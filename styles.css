@@ -1,16 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Playfair+Display:wght@500;600;700&display=swap');
 
 :root {
- --purple: #A58AB8;
-  --purple-dark: #806292;
-  --lavender: #EDE3F5;
-  --cream: #FFFAF5;
-  --text: #514657;
-  --muted: #998E9E;
+ --purple: #927052;
+  --purple-dark: #71543F;
+  --lavender: #E8DCCB;
+  --cream: #F4EDE2;
+  --text: #59483B;
+  --muted: #92816F;
 
-  --pink: #F6DFE8;
-  --yellow: #F8EDCF;
-  --mint: #DDEDE3;
+  --pink: #EBCBD0;
+  --yellow: #EDE2CF;
+  --mint: #D8E1CB;
 }
 
 * {
