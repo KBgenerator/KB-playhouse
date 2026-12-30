@@ -321,3 +321,137 @@ body {
     padding: 70px 7%;
   }
 }
+
+/* =================================
+   KB PLAYHOUSE - COTTAGECORE THEME
+================================= */
+
+:root {
+  --purple: #927CA5;
+  --purple-dark: #715D7E;
+  --lavender: #D8C9E8;
+  --cream: #F8F2E8;
+  --text: #51483F;
+  --muted: #928779;
+
+  --pink: #EBCBD0;
+  --yellow: #EEDDAE;
+  --mint: #D8E1CB;
+}
+
+/* Overall background */
+
+body {
+  background: #F8F4EC;
+  color: #51483F;
+}
+
+/* Navigation */
+
+.navbar {
+  background: #F8F4EC;
+  border-bottom: 1px solid #E7DDCE;
+}
+
+.logo span {
+  color: #927CA5;
+}
+
+.navbar nav a {
+  color: #756B5F;
+}
+
+.navbar nav a:hover {
+  color: #927CA5;
+}
+
+/* Buttons */
+
+.nav-button,
+.primary-button {
+  background: #927CA5;
+  color: #FFFDF8;
+}
+
+.nav-button:hover,
+.primary-button:hover {
+  background: #715D7E;
+}
+
+/* Welcome section */
+
+.welcome {
+  background:
+    radial-gradient(
+      ellipse at 15% 85%,
+      #E3E9D8 0%,
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 85% 15%,
+      #E9DCEB 0%,
+      transparent 48%
+    ),
+    #F8F2E8;
+}
+
+/* Welcome text */
+
+.welcome h1 span {
+  color: #927CA5;
+}
+
+/* Game section */
+
+.games-section {
+  background: #F8F4EC;
+}
+
+.game-card {
+  background: #FFFCF6;
+  border: 1px solid #E9DFD1;
+}
+
+.game-card:hover {
+  box-shadow: 0 15px 35px #806B5018;
+}
+
+.game-category {
+  color: #927CA5;
+}
+
+.game-link {
+  color: #806B91;
+}
+
+/* Game image placeholders */
+
+.little-world-image {
+  background:
+    linear-gradient(135deg, #E4D7E8, #D8E5D4);
+}
+
+.building-image {
+  background:
+    linear-gradient(135deg, #EBDCC9, #E9D8E2);
+}
+
+/* About section */
+
+.about-section {
+  background: #E8EBDD;
+}
+
+.about-section > p:last-child {
+  color: #7D806F;
+}
+
+/* Footer */
+
+.footer {
+  background: #F1E9DD;
+}
+
+.footer p {
+  color: #928779;
+}
