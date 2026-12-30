@@ -445,3 +445,41 @@ body {
 .footer p {
   color: var(--muted);
 }
+
+/* WELCOME BACKGROUND IMAGE */
+.welcome {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.welcome-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 0;
+}
+
+/* Soft white fade at the bottom */
+.welcome::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.10) 0%,
+    rgba(255, 255, 255, 0.15) 55%,
+    rgba(255, 255, 255, 0.75) 85%,
+    #fff 100%
+  );
+}
+
+.welcome-content {
+  position: relative;
+  z-index: 2;
+}
