@@ -1,9 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Playfair+Display:wght@500;600;700&display=swap');
 
 :root {
- --purple: #927052;
-  --purple-dark: #71543F;
-  --lavender: #E8DCCB;
+ --brown: #927052;
+  --brown-dark: #71543F;
+  --beige: #E8DCCB;
   --cream: #F4EDE2;
   --text: #59483B;
   --muted: #92816F;
@@ -323,19 +323,19 @@ body {
 }
 
 /* =================================
-   KB PLAYHOUSE - COTTAGECORE THEME
+   KB PLAYHOUSE - WARM COTTAGE THEME
 ================================= */
 
 :root {
-  --purple: #927CA5;
-  --purple-dark: #715D7E;
-  --lavender: #D8C9E8;
-  --cream: #F8F2E8;
-  --text: #51483F;
-  --muted: #928779;
+  --brown: #927052;
+  --brown-dark: #71543F;
+  --beige: #E8DCCB;
+  --cream: #F4EDE2;
+  --text: #59483B;
+  --muted: #92816F;
 
   --pink: #EBCBD0;
-  --yellow: #EEDDAE;
+  --yellow: #EDE2CF;
   --mint: #D8E1CB;
 }
 
@@ -343,7 +343,7 @@ body {
 
 body {
   background: #F8F4EC;
-  color: #51483F;
+  color: var(--text);
 }
 
 /* Navigation */
@@ -354,7 +354,7 @@ body {
 }
 
 .logo span {
-  color: #927CA5;
+  color: var(--brown);
 }
 
 .navbar nav a {
@@ -362,43 +362,35 @@ body {
 }
 
 .navbar nav a:hover {
-  color: #927CA5;
+  color: var(--brown);
 }
 
 /* Buttons */
 
 .nav-button,
 .primary-button {
-  background: #927CA5;
+  background: var(--brown);
   color: #FFFDF8;
 }
 
 .nav-button:hover,
 .primary-button:hover {
-  background: #715D7E;
+  background: var(--brown-dark);
 }
 
 /* Welcome section */
 
 .welcome {
   background:
-    radial-gradient(
-      ellipse at 15% 85%,
-      #E3E9D8 0%,
-      transparent 45%
-    ),
-    radial-gradient(
-      ellipse at 85% 15%,
-      #E9DCEB 0%,
-      transparent 48%
-    ),
+    radial-gradient(ellipse at 15% 85%, #E3E9D8 0%, transparent 45%),
+    radial-gradient(ellipse at 85% 15%, #E9DCEB 0%, transparent 48%),
     #F8F2E8;
 }
 
 /* Welcome text */
 
 .welcome h1 span {
-  color: #927CA5;
+  color: var(--brown);
 }
 
 /* Game section */
@@ -417,23 +409,21 @@ body {
 }
 
 .game-category {
-  color: #927CA5;
+  color: var(--brown);
 }
 
 .game-link {
-  color: #806B91;
+  color: var(--brown-dark);
 }
 
 /* Game image placeholders */
 
 .little-world-image {
-  background:
-    linear-gradient(135deg, #E4D7E8, #D8E5D4);
+  background: linear-gradient(135deg, #E4D7E8, #D8E5D4);
 }
 
 .building-image {
-  background:
-    linear-gradient(135deg, #EBDCC9, #E9D8E2);
+  background: linear-gradient(135deg, #EBDCC9, #E9D8E2);
 }
 
 /* About section */
@@ -453,5 +443,5 @@ body {
 }
 
 .footer p {
-  color: #928779;
+  color: var(--muted);
 }
