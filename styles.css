@@ -4,7 +4,7 @@
   --brown: #927052;
   --brown-dark: #71543F;
   --beige: #E8DCCB;
-  --cream: #F4EDE2;
+  --cream: #6D5542;
   --text: #59483B;
   --muted: #92816F;
 
@@ -28,8 +28,8 @@ html {
 }
 
 body {
-  font-family: 'Nunito', sans-serif;
-  background: #F8F4EC;
+   font-family: 'Nunito', sans-serif;
+  background: #6D5542;
   color: var(--text);
 }
 
@@ -42,7 +42,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: #F8F4EC;
+  background: #6D5542;
   border-bottom: 1px solid #E7DDCE;
 }
 
@@ -108,10 +108,10 @@ body {
   background-image:
     linear-gradient(
       to bottom,
-      rgba(248, 244, 236, 0.12) 0%,
-      rgba(248, 244, 236, 0.18) 40%,
-      rgba(248, 244, 236, 0.55) 75%,
-      #F8F4EC 100%
+     rgba(109, 85, 66, 0.10) 0%,
+    rgba(109, 85, 66, 0.25) 40%,
+    rgba(109, 85, 66, 0.65) 75%,
+    #6D5542 100%
     ),
     radial-gradient(
       ellipse at 15% 85%,
