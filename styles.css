@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Playfair+Display:wght@500;600;700&display=swap');
 
 :root {
- --brown: #927052;
+  --brown: #927052;
   --brown-dark: #71543F;
   --beige: #E8DCCB;
   --cream: #F4EDE2;
@@ -11,6 +11,10 @@
   --pink: #EBCBD0;
   --yellow: #EDE2CF;
   --mint: #D8E1CB;
+
+  --purple: var(--brown);
+  --purple-dark: var(--brown-dark);
+  --lavender: var(--beige);
 }
 
 * {
@@ -25,7 +29,7 @@ html {
 
 body {
   font-family: 'Nunito', sans-serif;
-  background: var(--cream);
+  background: #F8F4EC;
   color: var(--text);
 }
 
@@ -38,8 +42,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: #fffdfb;
-  border-bottom: 1px solid #f0ebf2;
+  background: #F8F4EC;
+  border-bottom: 1px solid #E7DDCE;
 }
 
 .logo {
@@ -51,7 +55,7 @@ body {
 }
 
 .logo span {
-  color: var(--purple);
+  color: var(--brown);
 }
 
 .navbar nav {
@@ -60,7 +64,7 @@ body {
 }
 
 .navbar nav a {
-  color: #665d6a;
+  color: #756B5F;
   text-decoration: none;
   font-size: 14px;
   font-weight: 700;
@@ -68,13 +72,13 @@ body {
 }
 
 .navbar nav a:hover {
-  color: var(--purple);
+  color: var(--brown);
 }
 
 .nav-button,
 .primary-button {
-  background: var(--purple);
-  color: white;
+  background: var(--brown);
+  color: #FFFDF8;
   padding: 12px 23px;
   border-radius: 30px;
   text-decoration: none;
@@ -85,7 +89,7 @@ body {
 
 .nav-button:hover,
 .primary-button:hover {
-  background: var(--purple-dark);
+  background: var(--brown-dark);
   transform: translateY(-2px);
 }
 
@@ -98,9 +102,32 @@ body {
   align-items: center;
   justify-content: center;
   text-align: center;
-  background:
-    radial-gradient(ellipse at 50% 100%, #e9ddf1 0%, transparent 65%),
-    linear-gradient(135deg, #fffdfb, #f8f2fb);
+
+  /* COTTAGE BACKGROUND IMAGE + SOFT FADE */
+
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(248, 244, 236, 0.12) 0%,
+      rgba(248, 244, 236, 0.18) 40%,
+      rgba(248, 244, 236, 0.55) 75%,
+      #F8F4EC 100%
+    ),
+    radial-gradient(
+      ellipse at 15% 85%,
+      rgba(227, 233, 216, 0.65) 0%,
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 85% 15%,
+      rgba(233, 220, 235, 0.65) 0%,
+      transparent 48%
+    ),
+    url("./background.jpg");
+
+  background-size: cover;
+  background-position: center 48%;
+  background-repeat: no-repeat;
 }
 
 .welcome-content {
@@ -108,7 +135,7 @@ body {
 }
 
 .eyebrow {
-  color: var(--purple);
+  color: var(--brown-dark);
   font-size: 11px;
   font-weight: 900;
   letter-spacing: 2.5px;
@@ -125,7 +152,7 @@ body {
 
 .welcome h1 span {
   display: block;
-  color: var(--purple);
+  color: var(--brown);
   font-family: 'Playfair Display', serif;
   font-weight: 600;
   font-style: italic;
@@ -143,6 +170,7 @@ body {
 
 .games-section {
   padding: 90px 10%;
+  background: #F8F4EC;
 }
 
 .section-heading {
@@ -167,8 +195,8 @@ body {
 }
 
 .game-card {
-  background: white;
-  border: 1px solid #eee9f0;
+  background: #FFFCF6;
+  border: 1px solid #E9DFD1;
   border-radius: 20px;
   overflow: hidden;
   transition: 0.3s;
@@ -176,7 +204,7 @@ body {
 
 .game-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 15px 35px #4c345012;
+  box-shadow: 0 15px 35px #806B5018;
 }
 
 .game-image {
@@ -187,15 +215,11 @@ body {
 }
 
 .little-world-image {
-  background-color: #e9e0ef;
-  background-image:
-    linear-gradient(135deg, #e8dced, #d9e7dc);
+  background: linear-gradient(135deg, #E4D7E8, #D8E5D4);
 }
 
 .building-image {
-  background-color: #e6dce9;
-  background-image:
-    linear-gradient(135deg, #e7dced, #e9e2d5);
+  background: linear-gradient(135deg, #EBDCC9, #E9D8E2);
 }
 
 .coming-soon {
@@ -203,7 +227,7 @@ body {
   top: 16px;
   left: 16px;
   background: white;
-  color: var(--purple-dark);
+  color: var(--brown-dark);
   padding: 7px 13px;
   border-radius: 20px;
   font-size: 11px;
@@ -215,7 +239,7 @@ body {
 }
 
 .game-category {
-  color: var(--purple);
+  color: var(--brown);
   font-size: 10px;
   letter-spacing: 1.5px;
   font-weight: 900;
@@ -235,7 +259,7 @@ body {
 }
 
 .game-link {
-  color: var(--purple);
+  color: var(--brown-dark);
   font-weight: 900;
   font-size: 13px;
 }
@@ -244,14 +268,14 @@ body {
 
 .about-section {
   padding: 95px 10%;
-  background: #f3edf7;
+  background: #E8EBDD;
   text-align: center;
 }
 
 .about-section > p:last-child {
   max-width: 570px;
   margin: 15px auto 0;
-  color: #807587;
+  color: #7D806F;
   line-height: 1.8;
 }
 
@@ -260,7 +284,7 @@ body {
 .footer {
   padding: 45px 8%;
   text-align: center;
-  background: #fffdfb;
+  background: #F1E9DD;
 }
 
 .footer .logo {
@@ -298,6 +322,7 @@ body {
   .welcome {
     min-height: 480px;
     padding: 85px 6%;
+    background-position: center center;
   }
 
   .welcome h1 {
@@ -320,128 +345,4 @@ body {
   .about-section {
     padding: 70px 7%;
   }
-}
-
-/* =================================
-   KB PLAYHOUSE - WARM COTTAGE THEME
-================================= */
-
-:root {
-  --brown: #927052;
-  --brown-dark: #71543F;
-  --beige: #E8DCCB;
-  --cream: #F4EDE2;
-  --text: #59483B;
-  --muted: #92816F;
-
-  --pink: #EBCBD0;
-  --yellow: #EDE2CF;
-  --mint: #D8E1CB;
-}
-
-/* Overall background */
-
-body {
-  background: #F8F4EC;
-  color: var(--text);
-}
-
-/* Navigation */
-
-.navbar {
-  background: #F8F4EC;
-  border-bottom: 1px solid #E7DDCE;
-}
-
-.logo span {
-  color: var(--brown);
-}
-
-.navbar nav a {
-  color: #756B5F;
-}
-
-.navbar nav a:hover {
-  color: var(--brown);
-}
-
-/* Buttons */
-
-.nav-button,
-.primary-button {
-  background: var(--brown);
-  color: #FFFDF8;
-}
-
-.nav-button:hover,
-.primary-button:hover {
-  background: var(--brown-dark);
-}
-
-/* Welcome section */
-
-.welcome {
-  background:
-    radial-gradient(ellipse at 15% 85%, #E3E9D8 0%, transparent 45%),
-    radial-gradient(ellipse at 85% 15%, #E9DCEB 0%, transparent 48%),
-    #F8F2E8;
-}
-
-/* Welcome text */
-
-.welcome h1 span {
-  color: var(--brown);
-}
-
-/* Game section */
-
-.games-section {
-  background: #F8F4EC;
-}
-
-.game-card {
-  background: #FFFCF6;
-  border: 1px solid #E9DFD1;
-}
-
-.game-card:hover {
-  box-shadow: 0 15px 35px #806B5018;
-}
-
-.game-category {
-  color: var(--brown);
-}
-
-.game-link {
-  color: var(--brown-dark);
-}
-
-/* Game image placeholders */
-
-.little-world-image {
-  background: linear-gradient(135deg, #E4D7E8, #D8E5D4);
-}
-
-.building-image {
-  background: linear-gradient(135deg, #EBDCC9, #E9D8E2);
-}
-
-/* About section */
-
-.about-section {
-  background: #E8EBDD;
-}
-
-.about-section > p:last-child {
-  color: #7D806F;
-}
-
-/* Footer */
-
-.footer {
-  background: #F1E9DD;
-}
-
-.footer p {
-  color: var(--muted);
 }
