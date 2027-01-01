@@ -6,8 +6,6 @@
   --beige: #E8DCCB;
   --cream: #F8F3EA;
   --green: #9EAD87;
-  --green-dark: #71845F;
-  --pink: #D9B6AD;
   --text: #51483F;
 }
 
@@ -46,43 +44,72 @@ body {
 }
 
 .game-header p {
-  font-size: 16px;
   margin-top: 8px;
 }
 
 .game-container {
   max-width: 1200px;
-  margin: 40px auto;
+  margin: 35px auto;
   padding: 20px;
 }
 
-.game-world {
-  min-height: 550px;
-  border-radius: 25px;
-  background: #B8C9A2;
-  border: 8px solid #E4D6C1;
+.game-toolbar {
   display: flex;
+  justify-content: space-between;
   align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 30px;
+  gap: 15px;
+  margin-bottom: 15px;
+  color: var(--brown-dark);
+  font-weight: 800;
+}
+
+.game-toolbar button {
+  border: 1px solid #D5C2A9;
+  border-radius: 20px;
+  padding: 10px 16px;
+  background: white;
+  color: var(--brown-dark);
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.game-world {
+  width: 100%;
+  overflow: hidden;
+  border: 7px solid #E4D6C1;
+  border-radius: 22px;
+  background: #AFC48F;
   box-shadow: 0 8px 25px rgba(80, 65, 45, 0.12);
 }
 
-.welcome-message {
-  background: rgba(255, 250, 242, 0.92);
-  padding: 35px;
-  border-radius: 20px;
-  max-width: 450px;
+#game-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
-.welcome-message h2 {
-  font-family: 'Playfair Display', serif;
+.game-instructions {
+  text-align: center;
+  padding: 22px;
+  line-height: 1.8;
+}
+
+.game-instructions p {
+  font-weight: 900;
   color: var(--brown-dark);
-  font-size: 28px;
-  margin-bottom: 12px;
+  font-size: 18px;
 }
 
-.welcome-message p {
-  font-size: 15px;
+.game-instructions span {
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .game-container {
+    padding: 10px;
+  }
+
+  .game-toolbar {
+    font-size: 13px;
+  }
 }
