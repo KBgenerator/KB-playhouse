@@ -17,15 +17,25 @@
 
   <main class="game-container">
 
+    <div class="game-toolbar">
+      <span>🌿 Your little village</span>
+      <button id="language-button" type="button">🌐 English</button>
+    </div>
+
     <section class="game-world">
-      <div class="welcome-message">
-        <h2>Welcome to your little world!</h2>
-        <p>Your cosy adventure starts here.</p>
-      </div>
+      <canvas id="game-canvas" width="960" height="560"
+        aria-label="Illustrated village game. Use the arrow keys or WASD to explore.">
+      </canvas>
     </section>
 
+    <div class="game-instructions">
+      <p>Explore your little world!</p>
+      <span>Use the arrow keys or W, A, S, D to move.</span>
+    </div>
+
   </main>
-  
+
   <script src="cosy-cottage.js"></script>
+
 </body>
 </html>
