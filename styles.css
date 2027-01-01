@@ -152,7 +152,7 @@ rgba(192, 157, 125, 0.65) 75%,
 
 .welcome h1 span {
   display: block;
-  color: var(--brown);
+  color: #806047;
   font-family: 'Playfair Display', serif;
   font-weight: 600;
   font-style: italic;
