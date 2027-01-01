@@ -185,7 +185,9 @@ rgba(192, 157, 125, 0.65) 75%,
 }
 
 .section-heading > div > p:last-child {
-  color: var(--muted);
+  color: #493629;
+  font-size: 19px;
+  font-weight: 600;
 }
 
 .game-grid {
@@ -273,10 +275,11 @@ rgba(192, 157, 125, 0.65) 75%,
 }
 
 .about-section > p:last-child {
-  max-width: 570px;
+  max-width: 650px;
   margin: 15px auto 0;
   color: #493629;
-  font-size: 19px;
+  font-size: 23px !important;
+  font-weight: 600;
   line-height: 1.8;
 }
 
