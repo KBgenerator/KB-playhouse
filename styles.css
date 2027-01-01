@@ -5,9 +5,9 @@
   --brown-dark: #71543F;
   --beige: #E8DCCB;
   --cream: #C09D7D;
-  --text: #59483B;
-  --muted: #92816F;
-
+  --text: #493629;
+  --muted: #705641;
+  
   --pink: #EBCBD0;
   --yellow: #EDE2CF;
   --mint: #D8E1CB;
@@ -108,10 +108,10 @@ body {
   background-image:
     linear-gradient(
       to bottom,
-     rgba(109, 85, 66, 0.10) 0%,
-    rgba(109, 85, 66, 0.25) 40%,
-    rgba(109, 85, 66, 0.65) 75%,
-    #C09D7D 100%
+    rgba(192, 157, 125, 0.10) 0%,
+rgba(192, 157, 125, 0.25) 40%,
+rgba(192, 157, 125, 0.65) 75%,
+#C09D7D 100%
     ),
     radial-gradient(
       ellipse at 15% 85%,
@@ -170,7 +170,7 @@ body {
 
 .games-section {
   padding: 90px 10%;
-  background: #F8F4EC;
+  background: #C09D7D;
 }
 
 .section-heading {
@@ -268,7 +268,7 @@ body {
 
 .about-section {
   padding: 95px 10%;
-  background: #E8EBDD;
+  background: #C09D7D;
   text-align: center;
 }
 
@@ -284,7 +284,7 @@ body {
 .footer {
   padding: 45px 8%;
   text-align: center;
-  background: #F1E9DD;
+  background: #C09D7D;
 }
 
 .footer .logo {
